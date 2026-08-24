@@ -1,0 +1,7 @@
+# Bash prompt settings.
+# Colors use ANSI 256-color numbers.
+time_format: '%H:%M'
+time_color: '36'
+dir_color: '34'
+max_dir_length: 40
+show_status: true
